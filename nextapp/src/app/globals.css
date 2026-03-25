@@ -1,0 +1,302 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Keyframes ─────────────────────────────────────────── */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(20px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes pulse-ring {
+  0%   { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(139,0,0,0.4); }
+  70%  { transform: scale(1);    box-shadow: 0 0 0 8px rgba(139,0,0,0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(139,0,0,0); }
+}
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-6px); }
+}
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes progress-fill {
+  from { width: 0%; }
+}
+
+@keyframes waveHand {
+  0%, 100% { transform: rotate(0deg); }
+  20%       { transform: rotate(25deg); }
+  40%       { transform: rotate(-10deg); }
+  60%       { transform: rotate(20deg); }
+  80%       { transform: rotate(-5deg); }
+}
+@keyframes popIn {
+  0%   { opacity: 0; transform: scale(0.6) translateY(24px); }
+  70%  { transform: scale(1.08) translateY(-4px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+@keyframes iconBounce {
+  0%, 100% { transform: translateY(0) scale(1); }
+  40%       { transform: translateY(-6px) scale(1.15); }
+  60%       { transform: translateY(-3px) scale(1.08); }
+}
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes countGlow {
+  0%, 100% { text-shadow: none; }
+  50%       { text-shadow: 0 0 12px currentColor; }
+}
+@keyframes floatA {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33%       { transform: translateY(-18px) rotate(6deg); }
+  66%       { transform: translateY(-8px) rotate(-4deg); }
+}
+@keyframes floatB {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  40%       { transform: translateY(-22px) rotate(-8deg); }
+  70%       { transform: translateY(-10px) rotate(5deg); }
+}
+@keyframes floatC {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50%       { transform: translateY(-14px) scale(1.08); }
+}
+@keyframes orbitSpin {
+  from { transform: rotate(0deg) translateX(38px) rotate(0deg); }
+  to   { transform: rotate(360deg) translateX(38px) rotate(-360deg); }
+}
+@keyframes dash {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes ripple {
+  0%   { transform: scale(0.8); opacity: 0.6; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+@keyframes barGrow {
+  from { transform: scaleY(0); }
+  to   { transform: scaleY(1); }
+}
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(139,0,0,0.3); }
+  50%       { box-shadow: 0 0 0 8px rgba(139,0,0,0); }
+}
+@keyframes morphBlob {
+  0%,100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  25%      { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+  50%      { border-radius: 50% 60% 30% 60% / 30% 40% 70% 50%; }
+  75%      { border-radius: 40% 50% 60% 30% / 70% 30% 50% 60%; }
+}
+@keyframes shimmerText {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes particleDrift {
+  0%   { transform: translateY(0px) translateX(0px) scale(1);   opacity: 0.6; }
+  33%  { transform: translateY(-20px) translateX(8px) scale(1.1); opacity: 0.9; }
+  66%  { transform: translateY(-10px) translateX(-6px) scale(0.9); opacity: 0.5; }
+  100% { transform: translateY(0px) translateX(0px) scale(1);   opacity: 0.6; }
+}
+@keyframes scanLine {
+  0%   { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+@keyframes typewriter {
+  from { width: 0; }
+  to   { width: 100%; }
+}
+@keyframes blink {
+  0%, 100% { border-color: transparent; }
+  50%       { border-color: rgba(255,255,255,0.8); }
+}
+@keyframes tiltIn {
+  from { opacity: 0; transform: perspective(600px) rotateX(12deg) translateY(20px); }
+  to   { opacity: 1; transform: perspective(600px) rotateX(0deg) translateY(0); }
+}
+@keyframes radarSpin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes neonFlicker {
+  0%,19%,21%,23%,25%,54%,56%,100% { opacity: 1; }
+  20%,24%,55% { opacity: 0.4; }
+}
+.animate-floatA { animation: floatA 6s ease-in-out infinite; }
+.animate-floatB { animation: floatB 8s ease-in-out infinite; }
+.animate-floatC { animation: floatC 5s ease-in-out infinite; }
+.animate-ripple  { animation: ripple 2s ease-out infinite; }
+.animate-glow-pulse { animation: glowPulse 2.5s ease-in-out infinite; }
+.animate-morph-blob { animation: morphBlob 8s ease-in-out infinite; }
+.shimmer-text {
+  background: linear-gradient(90deg, rgba(255,255,255,0.6) 0%, white 40%, rgba(255,255,255,0.6) 60%, rgba(255,255,255,0.3) 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmerText 3s linear infinite;
+}
+/* 3-D tilt card */
+.tilt-card {
+  transform-style: preserve-3d;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.tilt-card:hover {
+  box-shadow: 0 20px 40px rgba(139,0,0,0.18) !important;
+}
+.animate-fadeIn       { animation: fadeIn      0.3s ease-out forwards; }
+.animate-fadeInDown   { animation: fadeInDown  0.5s ease-out forwards; }
+.animate-fadeInUp     { animation: fadeInUp    0.5s ease-out forwards; }
+.animate-slideInLeft  { animation: slideInLeft 0.4s ease-out forwards; }
+.animate-slideInRight { animation: slideInRight 0.4s ease-out forwards; }
+.animate-scaleIn      { animation: scaleIn     0.3s ease-out forwards; }
+.animate-float        { animation: float       3s ease-in-out infinite; }
+.animate-spin-slow    { animation: spin-slow   3s linear infinite; }
+.animate-pulse-ring   { animation: pulse-ring  2s ease-out infinite; }
+
+/* Skeleton shimmer */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e8e8e8 50%, #f0f0f0 75%);
+  background-size: 400px 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+  border-radius: 8px;
+}
+
+/* Smooth page transitions */
+.page-enter {
+  animation: fadeInUp 0.4s ease-out forwards;
+}
+
+/* Card hover lift */
+.card-hover {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.1) !important;
+}
+
+/* Button press effect */
+.btn-press {
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+/* Sidebar nav item */
+.nav-item {
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease, padding-left 0.2s ease;
+}
+.nav-item:hover {
+  transform: translateX(3px);
+}
+
+/* Progress bar animated fill */
+.progress-animated {
+  animation: progress-fill 1s ease-out forwards;
+}
+
+/* ── Variables ─────────────────────────────────────────── */
+:root {
+  --bg:           #f4f4f5;
+  --bg-card:      #ffffff;
+  --bg-surface:   #ececec;
+  --bg-hover:     #f0f0f0;
+  --primary:      #8b0000;
+  --primary-2:    #c0392b;
+  --gold:         #e8a020;
+  --text:         #1a1a1a;
+  --text-muted:   #666666;
+  --text-faint:   #aaaaaa;
+  --border:       #e2e2e2;
+  --border-light: #f0f0f0;
+  --shadow:       rgba(0,0,0,0.06);
+  --shadow-card:  rgba(0,0,0,0.04);
+}
+
+.dark {
+  --bg:           #0f0f10;
+  --bg-card:      #1a1a1e;
+  --bg-surface:   #242428;
+  --bg-hover:     #2a2a2e;
+  --primary:      #c0392b;
+  --primary-2:    #e74c3c;
+  --gold:         #f0b429;
+  --text:         #f0f0f0;
+  --text-muted:   #a0a0a8;
+  --text-faint:   #606068;
+  --border:       #2e2e34;
+  --border-light: #252528;
+  --shadow:       rgba(0,0,0,0.4);
+  --shadow-card:  rgba(0,0,0,0.3);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ── Dark mode global overrides ────────────────────────── */
+.dark input,
+.dark textarea,
+.dark select {
+  color-scheme: dark;
+  background: var(--bg-surface) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: var(--text-faint) !important;
+}
+
+/* Skeleton dark */
+.dark .skeleton {
+  background: linear-gradient(90deg, #1e1e22 25%, #252528 50%, #1e1e22 75%);
+  background-size: 400px 100%;
+}
+
+/* Card hover dark */
+.dark .card-hover:hover {
+  box-shadow: 0 12px 32px rgba(0,0,0,0.4) !important;
+}
+
+.page-root {
+  position: relative;
+  min-height: 100vh;
+}
+
+input, textarea, select {
+  color-scheme: light;
+}
+
